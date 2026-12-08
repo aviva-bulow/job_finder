@@ -1436,3 +1436,6 @@ companies:
 - name: Piq Energy
   ats_type: ashby
   token: piq-energy
+- name: Housing Connector
+  ats_type: greenhouse
+  token: housingconnector
